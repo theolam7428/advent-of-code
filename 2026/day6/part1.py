@@ -34,6 +34,7 @@ def solution(instructions):
         eccentricities[light] = max(distances.values())
     
     center = min(eccentricities, key=eccentricities.get)
+    print(graph)
     return center
     
         
